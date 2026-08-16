@@ -31,11 +31,11 @@ def train():
     model.fit(X_res, y_res)
     
     # 6. Simpan Model dan TF-IDF
-    os.makedirs('../models', exist_ok=True)
-    joblib.dump(model, '../models/knn_model.joblib')
+    os.makedirs('models', exist_ok=True)
+    joblib.dump(model, 'models/knn_model.joblib')
     
     # Simpan juga TF-IDF Vectorizer-nya di sini
-    joblib.dump(tfidf, '../models/tfidf_vectorizer.joblib')
+    joblib.dump(tfidf, 'models/tfidf_vectorizer.joblib')
     
     print("Model KNN berhasil dilatih dan disimpan di folder models!")
 
